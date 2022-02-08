@@ -2,7 +2,6 @@ Chronoamperometry applies different potential steps for predefined amounts of ti
 
 # General Features
 - Current averaging
-- Sweeping up or down
 - 537 μV : step size resolution
 - 3 ms : sampling rate resolution
 - 50 : amount of distinct potential steps
