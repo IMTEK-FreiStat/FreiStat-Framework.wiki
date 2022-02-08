@@ -2,7 +2,6 @@ Normal pulse voltammetry applies a base potential to an electrochemical cell. Fr
 
 # General Features
 - Current averaging
-- Sweeping up or down
 - 537 μV : step size resolution
 - 3 ms : potential step resolution
 
