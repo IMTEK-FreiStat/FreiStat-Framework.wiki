@@ -16,7 +16,7 @@ run_NPV = Run_NPV(logger= Logger,
                   mode= Mode
                   )
 
-strExportPath = Run_NPV.start(BaseVoltage= 0.0,
+strExportPath = run_NPV.start(BaseVoltage= 0.0,
                               StartVoltage= 0.2,
                               StopVoltage= 1.2,
                               DeltaV_Staircase= 0.004,
