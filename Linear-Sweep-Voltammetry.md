@@ -88,10 +88,10 @@ After defining the class parameters, the actual experiment parameters need to be
 - Cycle : Amount of cycles
 - CurrentRange : Current range at which the potentiostat should operate in A
 - FixedWEPotential : Use a fixed potential for the working electrode
-- MainsFilter : Actiavete the 50/ 60 Hz mains filter
+- MainsFilter : Activate the 50/ 60 Hz mains filter
 - Sinc2_Oversampling : Oversampling rate for Sinc2
 - Sinc3_Oversampling : Oversampling rate for Sinc3
-- EnableOptimizer : Enable the optimzier which tunes the parameters
+- EnableOptimizer : Enable the optimizer which tunes the parameters
 - LowPerformanceMode : Disabling the plotting of the data
 
 **Return value:**
