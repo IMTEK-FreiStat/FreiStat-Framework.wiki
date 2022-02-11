@@ -45,7 +45,7 @@ The base structure of the experiment type telegram is depicted below.
 - `Experiment Type` indicates the microcontroller which experiment should be executed
   
 #### Example:
-The following JSON-telegram shows the example for [[cyclic voltammetry|Electrochemical methods#Cyclic Voltammetry]].
+The following JSON-telegram shows the example for [[cyclic voltammetry|Cyclic Voltammetry]].
 ```JSON
 {"C":1,"ExT": "CV"}
 ```
@@ -70,7 +70,7 @@ The base structure of the experiment parameter telegram is depicted below.
 - `{...}` contains all the experiment parameters stored as indexed values
   
 #### Example:
-The following JSON-telegram shows the example for [[cyclic voltammetry|Electrochemical methods#Cyclic Voltammetry]].
+The following JSON-telegram shows the example for [[cyclic voltammetry|Cyclic Voltammetry]].
 ```JSON
 {"C":2,"ExP":{"pSP":500.4395,"pLP":-620.0,"pUP":1050.0,"pSZ":2.0,"pSR":200.0,"pC":1,"pLRS":11,"pFWP":1,"pMF":0,"pOS2":1,"pOS3":2}}
 ```
