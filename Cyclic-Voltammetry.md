@@ -1,10 +1,20 @@
-Cyclic Voltammetry applies a potential in form of a triangular form to an electrochemical cell and measures the resulting cell current. The method implemented by the framework implements cyclic voltammetry with current averaging. After each voltage step the data is sampled an either send as a JSON telegram to the python framework or stored directly on an SD-card, depending on the chosen operation mode (see [[Installation|Installation]]).
+# Overview
+Cyclic Voltammetry (CV) applies a potential in form of a triangular form to an electrochemical cell and measures the resulting cell current. The method implemented by the framework implements cyclic voltammetry with current averaging. After each voltage step the data is sampled an either send as a JSON telegram to the python framework or stored directly on an SD-card, depending on the chosen operation mode (see [[Installation|Installation]]).
 
-# General Features
+## General Features
 - Current averaging
 - Sweeping up or down
 - 537 μV : step size resolution
 - 2.875 ms : step time resolution
+  
+## Cell Potential
+<img src="https://github.com/IMTEK-FreiStat/FreiStat-Framework/raw/main/Wiki/Assets/CV_Overview.jpg" width="800">  
+  
+1. StartVoltage
+2. FirstVertex
+3. SecondVertex
+4. Stepsize / Scanrate
+5. Stepsize
 
 # Implementing the method
 ```Python
