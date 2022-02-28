@@ -1,9 +1,20 @@
-Normal pulse voltammetry applies a base potential to an electrochemical cell. From this potential, potential peaks are applied for a defined time to the cell, which increase with each step until a certain stop potential is reached. The cell current is then measured at the end of each potential peak and base potential. The method implemented by the framework implements normal pulse voltammetry with current averaging over the sampling duration at the end of each applied potential. At the end of every applied potential, the data is sampled an either send as a JSON telegram to the python framework or stored directly on an SD-card, depending on the chosen operation mode (see [[Installation|Installation]]).
+# Overview
+Normal pulse voltammetry (NPV) applies a base potential to an electrochemical cell. From this potential, potential peaks are applied for a defined time to the cell, which increase with each step until a certain stop potential is reached. The cell current is then measured at the end of each potential peak and base potential. The method implemented by the framework implements normal pulse voltammetry with current averaging over the sampling duration at the end of each applied potential. At the end of every applied potential, the data is sampled an either send as a JSON telegram to the python framework or stored directly on an SD-card, depending on the chosen operation mode (see [[Installation|Installation]]).
 
-# General Features
+## General Features
 - Current averaging
 - 537 μV : step size resolution
 - 3 ms : potential step resolution
+
+## Cell Potential
+<img src="https://github.com/IMTEK-FreiStat/FreiStat-Framework/raw/main/Wiki/Assets/NPV_Overview.jpg" width="800">
+  
+1. BaseVoltage
+2. StartVoltage
+3. StopVoltage 
+4. DeltaV_Staircase
+5. Pulse_Lengths
+6. Sampling_Duration
 
 # Implementing the method
 ```Python
