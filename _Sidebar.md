@@ -5,7 +5,6 @@
 ### 2. [[Hardware|Hardware]]
 
 ## Electrochemical Methods
-### - [[General Information|Electrochemical Methods]]
 ### - [[Chronoamperometry (CA)|Chronoamperometry]]
 ### - [[Linear Sweep Voltammetry (LSV)|Linear Sweep Voltammetry]]
 ### - [[Cyclic Voltammetry (CV)|Cyclic Voltammetry]]
