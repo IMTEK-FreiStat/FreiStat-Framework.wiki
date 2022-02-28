@@ -1,10 +1,21 @@
-Differential pulse voltammetry applies a staircase potential to an electrochemical cell. At the start of new staircase potential, a peak occurs for a defined time. This peak is a constant onset onto the staircase potential. The cell current is then measured at the end of each potential peak and before a new staircase potential is applied. The method implemented by the framework implements differential pulse voltammetry with current averaging over the sampling duration at the end of each applied potential. At the end of every applied potential, the data is sampled an either send as a JSON telegram to the python framework or stored directly on an SD-card, depending on the chosen operation mode (see [[Installation|Installation]]).
+# Overview
+Differential pulse voltammetry (DPV) applies a staircase potential to an electrochemical cell. At the start of new staircase potential, a peak occurs for a defined time. This peak is a constant onset onto the staircase potential. The cell current is then measured at the end of each potential peak and before a new staircase potential is applied. The method implemented by the framework implements differential pulse voltammetry with current averaging over the sampling duration at the end of each applied potential. At the end of every applied potential, the data is sampled an either send as a JSON telegram to the python framework or stored directly on an SD-card, depending on the chosen operation mode (see [[Installation|Installation]]).
 
-# General Features
+## General Features
 - Current averaging
 - 537 μV : step size resolution
 - 3 ms : potential step resolution
 
+## Cell Potential
+<img src="https://github.com/IMTEK-FreiStat/FreiStat-Framework/raw/main/Wiki/Assets/DPV_Overview.jpg" width="800">
+  
+1. StartVoltage
+2. StopVoltage
+3. DeltaV_Staircase
+4. DeltaV_Peak 
+5. Pulse_Lengths
+6. Sampling_Duration
+ 
 # Implementing the method
 ```Python
 from FreiStat.Methods.run_differential_pulse_voltammetry import Run_DPV
