@@ -1,11 +1,19 @@
-Chronoamperometry applies different potential steps for predefined amounts of time to an electrochemical cell and measures the resulting cell current. The method implemented by the framework implements chronoamperometry with current averaging over the defined sampling rate. With every sampling rate interval, the data is sampled an either send as a JSON telegram to the python framework or stored directly on an SD-card, depending on the chosen operation mode (see [[Installation|Installation]]).
-
-# General Features
+# Overview
+Chronoamperometry (CA) applies different potential steps for predefined pulse lengths to an electrochemical cell and measures the resulting cell current. The method implemented by the framework implements chronoamperometry with current averaging over the defined sampling rate. With every sampling rate interval, the data is sampled an either send as a JSON telegram to the python framework or stored directly on an SD-card, depending on the chosen operation mode (see [[Installation|Installation]]).
+  
+## General Features
 - Current averaging
 - 537 μV : step size resolution
 - 3 ms : sampling rate resolution
 - 50 : amount of distinct potential steps
-
+  
+## Cell Potential
+<img src="https://github.com/IMTEK-FreiStat/FreiStat-Framework/raw/main/Wiki/Assets/CA_Overview.jpg" width="800">
+  
+1. Potential_Steps  
+2. Pulse_Lengths  
+3. Sampling_Rate  
+  
 # Implementing the method
 ```Python
 from FreiStat.Methods.run_chronoamperometry import Run_CA
