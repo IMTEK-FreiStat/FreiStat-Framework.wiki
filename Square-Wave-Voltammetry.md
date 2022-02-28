@@ -1,9 +1,20 @@
-Square wave voltammetry uses an underlying staircase potential from which peaks are applied below and above the staircase potential. Each potential step is thereby applied for the half duty cycle to the electrochemical cell. The cell current is then measured at the end of each potential step. The method implemented by the framework implements square wave voltammetry with current averaging over the sampling duration at the end of each applied potential. At the end of every applied potential, the data is sampled an either send as a JSON telegram to the python framework or stored directly on an SD-card, depending on the chosen operation mode (see [[Installation|Installation]]).
+# Overview
+Square wave voltammetry (SWV) uses an underlying staircase potential from which peaks are applied below and above the staircase potential. Each potential step is thereby applied for the half duty cycle to the electrochemical cell. The cell current is then measured at the end of each potential step. The method implemented by the framework implements square wave voltammetry with current averaging over the sampling duration at the end of each applied potential. At the end of every applied potential, the data is sampled an either send as a JSON telegram to the python framework or stored directly on an SD-card, depending on the chosen operation mode (see [[Installation|Installation]]).
 
-# General Features
+## General Features
 - Current averaging
 - 537 μV : step size resolution
 - DutyCycle / 2 > 3 ms
+
+## Cell Potential
+<img src="https://github.com/IMTEK-FreiStat/FreiStat-Framework/raw/main/Wiki/Assets/SWV_Overview.jpg" width="800">
+  
+1. StartVoltage  
+2. StopVoltage  
+3. DeltaV_Staircase
+4. DeltaV_Peak 
+5. DutyCycle / 2
+6. Sampling_Duration
 
 # Implementing the method
 ```Python
