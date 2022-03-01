@@ -42,7 +42,7 @@ The Standalone mode uses an OLED-display in combination with the default values 
 After these steps are done, the software can be flashed onto the microcontroller and the FreiStat is ready for operation.
 
 # Python Framework
-When the software is installed with via the setup.py and pip install, all requirements are installed automatically. These requirements include the following external packages:
+When the software is installed via the setup.py and pip install, all requirements are installed automatically. These requirements include the following external packages:
 - [Matplotlib](https://matplotlib.org/stable/index.html)
 - [Numpy](https://numpy.org/doc/stable/index.html)
 - [Pyserial](https://pyserial.readthedocs.io/en/latest/index.html)
